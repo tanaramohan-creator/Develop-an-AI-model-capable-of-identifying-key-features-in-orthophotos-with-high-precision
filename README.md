@@ -1,0 +1,2 @@
+# Develop-an-AI-model-capable-of-identifying-key-features-in-orthophotos-with-high-precision
+Develop an AI model capable of identifying key features in orthophotos with high  precision. Use of AI/ML techniques for extraction of the following features from  SVAMITVA Drone Imagery: -  Building footprint extraction (built-up area from the drone image and classified roof-top based on observation of the imagery as RCC, Tiled, Tin, and Others.
